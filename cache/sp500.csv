@@ -6,7 +6,6 @@ ABBV,AbbVie,Health Care,Biotechnology,1551152
 ACN,Accenture,Information Technology,IT Consulting & Other Services,1467373
 ADBE,Adobe Inc.,Information Technology,Application Software,796343
 AMD,Advanced Micro Devices,Information Technology,Semiconductors,2488
-AES,AES Corporation,Utilities,Independent Power Producers & Energy Traders,874761
 AFL,Aflac,Financials,Life & Health Insurance,4977
 A,Agilent Technologies,Health Care,Life Sciences Tools & Services,1090872
 APD,Air Products,Materials,Industrial Gases,2969
@@ -61,7 +60,6 @@ BAX,Baxter International,Health Care,Health Care Equipment,10456
 BDX,Becton Dickinson,Health Care,Health Care Equipment,10795
 BRK-B,Berkshire Hathaway,Financials,Multi-Sector Holdings,1067983
 BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail,764478
-TECH,Bio-Techne,Health Care,Life Sciences Tools & Services,842023
 BIIB,Biogen,Health Care,Biotechnology,875045
 BLK,BlackRock,Financials,Asset Management & Custody Banks,2012383
 BX,Blackstone Inc.,Financials,Asset Management & Custody Banks,1393818
@@ -393,6 +391,7 @@ RSG,Republic Services,Industrials,Environmental & Facilities Services,1060391
 RMD,ResMed,Health Care,Health Care Equipment,943819
 RVTY,Revvity,Health Care,Health Care Equipment,31791
 HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,1783879
+RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,1805284
 ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,1024478
 ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,84839
 ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,882835
@@ -407,6 +406,7 @@ SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,87347
 STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals",1137789
 SRE,Sempra,Utilities,Multi-Utilities,1032208
 NOW,ServiceNow,Information Technology,Systems Software,1373715
+SN,SharkNinja,Consumer Discretionary,Household Appliances,1957132
 SHW,Sherwin-Williams,Materials,Specialty Chemicals,89800
 SPG,Simon Property Group,Real Estate,Retail REITs,1063761
 SKYD,Skydance,Communication Services,Movies & Entertainment,2041610
