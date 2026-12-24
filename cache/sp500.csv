@@ -12,7 +12,6 @@ APD,Air Products,Materials,Industrial Gases,2969
 ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1559720
 AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,1086222
 ALB,Albemarle Corporation,Materials,Specialty Chemicals,915913
-ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,1035443
 ALGN,Align Technology,Health Care,Health Care Supplies,1097149
 ALLE,Allegion,Industrials,Building Products,1579241
 LNT,Alliant Energy,Utilities,Electric Utilities,352541
@@ -96,6 +95,7 @@ CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,1324404
 CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services,1100682
 SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage,316709
 CHTR,Charter Communications,Communication Services,Cable & Satellite,1091667
+LNG,Cheniere Energy,Energy,Oil & Gas Storage & Transportation,3570
 CVX,Chevron Corporation,Energy,Integrated Oil & Gas,93410
 CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,1058090
 CB,Chubb Limited,Financials,Property & Casualty Insurance,896159
@@ -319,7 +319,6 @@ MPWR,Monolithic Power Systems,Information Technology,Semiconductors,1280452
 MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,865752
 MCO,Moody's Corporation,Financials,Financial Exchanges & Data,1059556
 MS,Morgan Stanley,Financials,Investment Banking & Brokerage,895421
-MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,1285785
 MSI,Motorola Solutions,Information Technology,Communications Equipment,68505
 MSCI,MSCI,Financials,Financial Exchanges & Data,1408198
 NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,1120193
@@ -393,6 +392,7 @@ RVTY,Revvity,Health Care,Health Care Equipment,31791
 HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,1783879
 RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,1805284
 ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,1024478
+ROIV,Roivant Sciences,Health Care,Biotechnology,1635088
 ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,84839
 ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,882835
 ROST,Ross Stores,Consumer Discretionary,Apparel Retail,745732
